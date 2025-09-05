@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Learn about photography, a creative and expressive hobby for capturing moments." />
+  <title>Photography – My Favorite Hobby</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Photography – Capturing Moments</h1>
+  <h2>Why I Love Photography</h2>
+
+  <p id="description">Photography allows me to capture the world as I see it. Whether it's nature, people, or everyday objects, every photo tells a story.</p>
+
+  <img src="https://via.placeholder.com/400x250" alt="A camera on a tripod during sunset" />
+
+  <button id="changeTextBtn">Click to Learn More</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+// DOM manipulation: Change paragraph text on button click
+document.getElementById("changeTextBtn").addEventListener("click", function () {
+  document.getElementById("description").textContent =
+    "Photography helps me appreciate the small details in life, enhances creativity, and allows me to connect with others through visual storytelling.";
+});
+
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 1rem;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
